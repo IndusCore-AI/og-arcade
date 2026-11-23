@@ -14,7 +14,17 @@
       }
     }
   },
-  "champions": [],
+  "champions": [
+    {
+      "week": "2026-W47",
+      "login": "playmoresports",
+      "points": 25,
+      "wins": 1,
+      "scores": {
+        "snake": 50
+      }
+    }
+  ],
   "processed": [
     1,
     2,

@@ -1,25 +1,18 @@
 {
-  "week": "2026-W47",
-  "ends": "2026-11-23T00:00:00.000Z",
-  "updated": "2026-11-18T23:57:43.180Z",
+  "week": "2026-W48",
+  "ends": "2026-11-30T00:00:00.000Z",
+  "updated": "2026-11-23T07:20:32.575Z",
   "rules": 1,
   "games": {
-    "snake": [
-      {
-        "login": "playmoresports",
-        "score": 50
-      }
-    ],
+    "snake": [],
     "brick": [],
     "rocket": [],
     "claw": []
   },
-  "og": [
-    {
-      "login": "playmoresports",
-      "points": 25,
-      "wins": 1
-    }
-  ],
-  "champion": null
+  "og": [],
+  "champion": {
+    "week": "2026-W47",
+    "login": "playmoresports",
+    "points": 25
+  }
 }

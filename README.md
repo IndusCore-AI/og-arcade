@@ -3,13 +3,25 @@
 Four classic games in your Claude Code terminal, for while Claude works: **Snake**, **Brick Break**, **Little Rocket** and **Claw Rush**, hosted by Pip the penguin. A game freezes the moment Claude needs you. Everyone plays the same levels all week, and the best players end up right here.
 
 <!-- board:start -->
-### This week: week 47, ends Monday 00:00 UTC
+### 🏆 Last week's OG: [@playmoresports](https://github.com/playmoresports)
 
-| # | Player | Points | Snake | Brick Break | Little Rocket | Claw Rush |
-|--:|:--|--:|--:|--:|--:|--:|
-| 1 | <img src="https://github.com/playmoresports.png?size=40" width="20" height="20" alt=""> [@playmoresports](https://github.com/playmoresports) | **25** | 50 🥇 | · | · | · |
+<a href="https://github.com/playmoresports"><img src="https://github.com/playmoresports.png?size=128" width="64" height="64" alt="" align="left"></a>
+Won week 47 with **25 points** · Snake 50.
+<br clear="left">
 
-<sub>Updated 2026-11-18 23:57 UTC by the board's GitHub Action. Points per game: 25, 18, 15, 12, 10, 8, 6, 4, 2, 1 for the top ten.</sub>
+### This week: week 48, ends Monday 00:00 UTC
+
+Nobody has posted a run yet. Be the first: type `/og` in Claude Code, finish a game, press **b**.
+
+<details><summary>Hall of fame</summary>
+
+| Week | OG | Points |
+|:--|:--|--:|
+| 2026-W47 | <img src="https://github.com/playmoresports.png?size=40" width="20" height="20" alt=""> [@playmoresports](https://github.com/playmoresports) | 25 |
+
+</details>
+
+<sub>Updated 2026-11-23 07:20 UTC by the board's GitHub Action. Points per game: 25, 18, 15, 12, 10, 8, 6, 4, 2, 1 for the top ten.</sub>
 <!-- board:end -->
 
 <img src="docs/menu.png" alt="OG's Arcade docked beside the Claude Code transcript, Pip walking across the snow under the four game cards" width="100%">
