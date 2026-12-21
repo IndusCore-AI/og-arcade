@@ -9,7 +9,7 @@ Four classic games in your Claude Code terminal, for while Claude works: **Snake
 Won week 47 with **25 points** · Snake 50.
 <br clear="left">
 
-### This week: week 51, ends Monday 00:00 UTC
+### This week: week 52, ends Monday 00:00 UTC
 
 Nobody has posted a run yet. Be the first: type `/og` in Claude Code, finish a game, press **b**.
 
@@ -21,7 +21,7 @@ Nobody has posted a run yet. Be the first: type `/og` in Claude Code, finish a g
 
 </details>
 
-<sub>Updated 2026-12-14 13:49 UTC by the board's GitHub Action. Points per game: 25, 18, 15, 12, 10, 8, 6, 4, 2, 1 for the top ten.</sub>
+<sub>Updated 2026-12-21 05:14 UTC by the board's GitHub Action. Points per game: 25, 18, 15, 12, 10, 8, 6, 4, 2, 1 for the top ten.</sub>
 <!-- board:end -->
 
 <img src="docs/menu.png" alt="OG's Arcade docked beside the Claude Code transcript, Pip walking across the snow under the four game cards" width="100%">
